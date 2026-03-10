@@ -7,7 +7,7 @@
 
     public static void main()
     {
-       
+        Console.WriteLine("Error"); 
     }
     
 }
