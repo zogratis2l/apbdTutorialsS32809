@@ -1,14 +1,11 @@
-﻿public class StatisticsHelper
+﻿static double CalculateAvarage(int[] values)
 {
-    public void inputHandle()
+    double sum = 0;
+    for (int i = 0; i < values.Length; i++)
     {
-        
+        sum += values[i];
     }
 
-    public static void main()
-    {
-        Console.WriteLine("Error"); 
-    }
-    
+    return sum / values.Length;
 }
 
