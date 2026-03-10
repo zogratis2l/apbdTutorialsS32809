@@ -1,14 +1,12 @@
-﻿public class StatisticsHelper
+﻿static double CalculateAvarage(int[] values)
 {
-    public void inputHandle()
+    double avarage = 0;
+    for (int i = 0; i < values.Length; i++)
     {
-        
+        avarage += values[i];
     }
 
-    public static void main()
-    {
-        Console.WriteLine("Error"); 
-    }
-    
+    avarage /= values.Length;
+    return avarage;
 }
 
