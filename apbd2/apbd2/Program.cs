@@ -34,6 +34,6 @@ public class Calculations {
                     min = v;
             }
         }
-        
-        
+
+        return min;
     }
