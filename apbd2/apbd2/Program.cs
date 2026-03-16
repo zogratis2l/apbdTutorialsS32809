@@ -15,10 +15,10 @@ public class Calculations {
         {
             int max = values[0];
 
-            foreach (int v in values)
+            foreach (int value in values)
             {
-                if (v > max)
-                    max = v;
+                if (value > max)
+                    max = value;
             }
 
             return max;
