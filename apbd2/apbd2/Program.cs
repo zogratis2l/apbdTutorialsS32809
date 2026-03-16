@@ -17,6 +17,7 @@ public class Calculations {
 
             foreach (int v in values)
             {
+                Console.WriteLine(v);
                 if (v > max)
                     max = v;
             }
